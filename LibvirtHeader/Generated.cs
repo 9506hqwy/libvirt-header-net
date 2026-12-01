@@ -1105,6 +1105,8 @@ namespace Libvirt.Header {
         VirDomainEventStoppedFromSnapshot = 6,
         
         VirDomainEventStoppedRecreated = 7,
+        
+        VirDomainEventStoppedReboot = 8,
     }
     
     public enum VirDomainEventShutdownDetailType {
