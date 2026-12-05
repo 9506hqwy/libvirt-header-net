@@ -15,7 +15,7 @@ internal static class Code
 
         if (Code.IsPower2ValueOnly(def.Values.Select(v => v.Value)))
         {
-            var _ = cls.CustomAttributes.Add(new CodeAttributeDeclaration(typeof(FlagsAttribute).FullName!));
+            var _ = cls.CustomAttributes.Add(new CodeAttributeDeclaration(typeof(FlagsAttribute).FullName));
         }
 
         foreach (var value in def.Values)
